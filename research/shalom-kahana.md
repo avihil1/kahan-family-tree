@@ -1502,7 +1502,7 @@ Her Hungarian or Romanian civil first name has not been found. Her mother, siste
 
 **Yenta Zafir (Miller; Jolán)** — Leah’s sister. Leah wrote her name as Jenta Zafir; their brother Yehuda gave the civil name Jolán and the surname Safir / Szafir. The siblings’ pages disagree on her birth year and birthplace, and no birth entry has been inspected. Her baby daughter was murdered with her; a 1988 page names the child Nisel, born June 1943.
 
-**Ezra Miller (Emil)** — Leah’s brother. Yehuda gave the civil name Emil and described him as a yeshiva student born in 1920; Be’er Chaim also calls him a בחור, an unmarried young man. Leah’s page instead gives 1905 and a wife, Mari Tirer. This conflict is unresolved: it may be an error on the form or two different men, and no birth entry has been inspected.
+**Ezra Miller (Emil)** — Leah’s brother. Yehuda gave the civil name Emil and described him as a yeshiva student born in 1920; Be’er Chaim also calls him a בחור, an unmarried young man. Leah’s page instead gives 1905 and a wife, Mari Tirer. On 30 December 2026 Hillel Kahana reported that Yehuda himself was born in 1920 and that Ezra was older, so 1920 is not Ezra’s birth year. That fits Leah’s 1905 but does not prove it; whether he was married remains unresolved, and no birth entry has been inspected.
 
 **Ben Zion Wegh** — Leah’s maternal grandfather. Leah (1956) and Yehuda (1957) both name Henia’s parents as Ben Zion and Ratzi. Hillel Kahana reports that Leah’s children Menachem Ben Zion (1938–1941) and Ratzi (1934–1941) were named after them. No dates or places are known.
 
@@ -1520,7 +1520,7 @@ Her Hungarian or Romanian civil first name has not been found. Her mother, siste
 
 **יענטא זפיר (מילר; Jolán)** — אחותה של לאה. לאה כתבה את שמה Jenta Zafir; אחיהן יהודה מסר את השם הלועזי Jolán ואת שם המשפחה Safir / Szafir. הדפים של האחים חלוקים לגבי שנת הלידה ומקומה, ולא נבדק רישום לידה. בתה התינוקת נרצחה איתה; בדף מ־1988 שמה ניסל, ילידת יוני 1943.
 
-**עזרא מילר (Emil)** — אחיה של לאה. יהודה מסר את השם הלועזי Emil ותיאר אותו כבחור ישיבה יליד 1920; גם בבאר חיים הוא מכונה בחור. בדף של לאה רשומים 1905 ואישה בשם מרי טירר. הסתירה לא הוכרעה: ייתכן שזו טעות בטופס או שמדובר בשני אנשים, ולא נבדק רישום לידה.
+**עזרא מילר (Emil)** — אחיה של לאה. יהודה מסר את השם הלועזי Emil ותיאר אותו כבחור ישיבה יליד 1920; גם בבאר חיים הוא מכונה בחור. בדף של לאה רשומים 1905 ואישה בשם מרי טירר. ב־30 בדצמבר 2026 מסר הלל כהנא שיהודה עצמו נולד ב־1920 ושעזרא היה מבוגר ממנו, ולכן 1920 אינה שנת הלידה של עזרא. הדבר מתיישב עם 1905 שרשמה לאה אך אינו מוכיח אותה; השאלה אם היה נשוי נותרה פתוחה, ולא נבדק רישום לידה.
 
 **בן ציון וועג** — סבה של לאה מצד אמה. גם לאה (1956) וגם יהודה (1957) רשמו שהוריה של העניא הם בן ציון וראצי. הלל כהנא מסר שילדיה של לאה, מנחם בנציון (1938–1941) וראצי (1934–1941), נקראו על שמם. תאריכים ומקומות אינם ידועים.
 
