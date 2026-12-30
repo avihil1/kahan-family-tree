@@ -1466,3 +1466,14 @@ superseded for identity by this confirmation. Dov’s parentage and mother are s
 הלל מאשר בוודאות שהקבורה היא של **דב בר ברנט כהן**, ושיש תצלום של המצבה בספר של דודו. זיהוי הקבורה ושנת
 הפטירה **1928** נרשמו כאישור משפחתי וסימן השאלה הוסר. התצלום טרם נמסר לקריאה בשיחה זו; לא הומצאו שם ספר,
 עמוד או נוסח כתובת. 23 בינואר נשאר מיוחס לאינדקס JOWBR. שאלות הורי דב וזהות אמו נותרו נפרדות.
+
+
+## Shalom’s birth date confirmed — 30 December 2026
+
+Hillel confirms that his father Shalom Kahana was born on **1 February 1943**, the date already reported by Geni.
+The [Hebcal conversion](https://www.hebcal.com/converter?gd=1&gm=2&gy=1943&g2h=1) is **26 Sh’vat 5703**, consistent
+with the family memorial’s year 5703. This is family testimony and calendar conversion; the Romanian birth entry
+has still not been located, and his civil name in it is unknown. Earlier “unverified” wording is superseded for the date.
+
+הלל מאשר שאביו שלום כהנא נולד ב־**1 בפברואר 1943**, **כ״ו בשבט תש״ג**. זהו אישור משפחתי והמרת לוח; רישום הלידה
+הרומני טרם אותר, והשם הלועזי הרשום בו אינו ידוע.

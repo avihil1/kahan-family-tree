@@ -3928,7 +3928,7 @@ Earlier research notes, before the 13:56 family corrections:
 
 **Finding and confidence:** Existing identity; baseline retained. Retain the family/source qualifications below.
 
-**Birth:** 1943-02-01 (Geni-reported; unverified), Timișoara, Romania (family memorial)
+**Birth:** 1 February 1943 (family-confirmed date); 26 Sh'vat 5703 (calendar conversion), Timișoara, Romania (family memorial)
 
 **Death:** 1996-03-30 (Geni-reported; unverified)
 
