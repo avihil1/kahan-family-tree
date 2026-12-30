@@ -1,8 +1,23 @@
-# 78 newly added people — what changed
+# 85 newly added people — what changed
 
-Comparison with the original 149-person baseline: the current tree has 227 named people. The 78 records below are additions, including names that replace previously unnamed slots. They are not 78 newly proved archival identities. Dvir replaces a rejected source claim for Rachel; the family supplied a new identity, not a renamed Geni record.
+Comparison with the original 149-person baseline: the current tree has 234 named people. The 85 records below are additions, including names that replace previously unnamed slots. They are not 85 newly proved archival identities. Dvir replaces a rejected source claim for Rachel; the family supplied a new identity, not a renamed Geni record.
 
 [Graph view](../tree.html) · [Nested list](../list.html) · [Dated 201-person review plus current addendum](descendants-review.html)
+
+## Leah’s family, Miller and Wegh — 30 December 2026
+
+Seven named additions; all 227 previous people and child edges are preserved. Avraham’s wife Pava and Ben Zion’s wife Ratzi are shown as spouses.
+[Evidence and conflicts](shalom-kahana.md#leahs-family-miller-and-wegh--30-december-2026).
+
+| Person and relationship | Dates / claim | Evidence status |
+| --- | --- | --- |
+| [Avraham Miller](../tree.html#avraham-miller) — Leah’s paternal grandfather | dates unknown | Family testimony on Yad Vashem pages; no birth or death entry inspected; [source](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28022033_368_2133/224.jpg). |
+| [Yitzhak Aizik Miller (Müller)](../tree.html#yitzhak-aizik-miller) — Leah’s father | c.1880–1890 – 1944 | Family testimony on Yad Vashem pages; no birth or death entry inspected; [source](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28022033_368_2133/224.jpg). |
+| [Leah Kahana (Miller)](../tree.html#leah-miller) — wife of Chaim Arye Leb Kahana | c.1907 – before 1983 | Family testimony on Yad Vashem pages; no birth or death entry inspected; [source](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28022033_368_2133/224.jpg). |
+| [Yenta Zafir (Miller; Jolán)](../tree.html#yenta-miller-zafir) — Leah’s sister | c.1908–1914 – 1944 | Family testimony on Yad Vashem pages; no birth or death entry inspected; [source](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/23021836_215_1410/189.jpg). |
+| [Ezra Miller (Emil)](../tree.html#ezra-miller) — Leah’s brother | 1905/1920 – 1945 | Family testimony on Yad Vashem pages; no birth or death entry inspected; [source](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/01030808_245_2135/36.jpg). |
+| [Ben Zion Wegh](../tree.html#ben-zion-wegh) — Leah’s maternal grandfather | dates unknown | Family testimony on Yad Vashem pages; no birth or death entry inspected; [source](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28022024_332_2132/43.jpg). |
+| [Henia Miller (Wegh; Hedvig)](../tree.html#henia-wegh) — Leah’s mother | c.1885 – 1944 | Family testimony on Yad Vashem pages; no birth or death entry inspected; [source](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28022024_332_2132/43.jpg). |
 
 ## Live DFS additions — 2 November 2026
 

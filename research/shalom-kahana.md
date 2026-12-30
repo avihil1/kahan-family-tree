@@ -1488,3 +1488,56 @@ has still not been located, and his civil name in it is unknown. Earlier “unve
 Sources: [catalogue, pages 15–16](https://bidspirit-images.global.ssl.fastly.net/brandauctionDocs/676/catalog/_13_.pdf#page=16); [Be’er Chaim title page](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/documentation4/5/full_pdf_srika/9835770/00006.jpg).
 
 30 בדצמבר 2026: נמצאה חותמתו האישית מטימישוארה, בצילום בקטלוג מכירה פומבית על עותק של ערבי נחל (יוזעפאף, תר״מ), מכירה 13 של Brand, פריט 27. נוסחה: ״חיים אריה כהנא / טימישארא - Timișoara / KAHAN CH. LEIB״, ומכאן שהשתמש שם בכתיב הלועזי Kahan. החותמת אינה מתוארכת. לפי הקטלוג אביו הוא הרב דב כהנא, הוא נתמנה לדומ״ץ בטימישוארה בשנת תרצ״ג (1932–1933), ולאחר מכן עמד בראש ישיבת נדבורנה ״מאמר מרדכי״ בתל אביב־יפו. העיר והישיבה תואמות את שער ספרו באר חיים; שנת המינוי נשענת על הקטלוג בלבד. הייחוס בקטלוג לבעל קונטרס הספיקות מסיגט לא אומץ.
+
+
+## Leah’s family, Miller and Wegh — 30 December 2026
+
+**Avraham Miller** — Leah’s paternal grandfather. Leah (1956) and Yehuda (1957) both name Yitzhak Aizik’s parents as Avraham and Pava. The surname is taken from the son; no dates or places are known.
+
+**Yitzhak Aizik Miller (Müller)** — Leah’s father, a ritual slaughterer (shochet). The family lived in Săpânța, Maramureș, and later in Nyírgebe, Hungary. Leah gave his birth year as 1880 and Yehuda as 1887. Leah’s birthplace entry is hard to read and does not match Kalina. She gave Mátészalka as the place of death; Yehuda gave Auschwitz. Both pages report five children; three are shown here, Yehuda survived and completed his own pages, and the fifth is not named in the pages inspected.
+
+**Leah Kahana (Miller)** — 30 December 2026: Leah’s birth family was identified from five Yad Vashem Pages of Testimony that she completed and signed in Jaffa in November 1956, for her father, mother, sister, brother and brother-in-law. She signed in Hebrew, as לאה or לאה כהנא. The names agree with the memorial page of her husband’s book Be’er Chaim, and with separate pages by her brother Yehuda and by a grandson, Dov Kahana.
+
+Her Hungarian or Romanian civil first name has not been found. Her mother, sister and brother also had civil names (Hedvig, Jolán and Emil), so she may have had one too. Birth entries from about 1905–1909 in Nyírgelse and Nyírgebe, Hungary, and in Săpânța are the next records to check; none of these is an established birthplace.
+
+**Yenta Zafir (Miller; Jolán)** — Leah’s sister. Leah wrote her name as Jenta Zafir; their brother Yehuda gave the civil name Jolán and the surname Safir / Szafir. The siblings’ pages disagree on her birth year and birthplace, and no birth entry has been inspected. Her baby daughter was murdered with her; a 1988 page names the child Nisel, born June 1943.
+
+**Ezra Miller (Emil)** — Leah’s brother. Yehuda gave the civil name Emil and described him as a yeshiva student born in 1920; Be’er Chaim also calls him a בחור, an unmarried young man. Leah’s page instead gives 1905 and a wife, Mari Tirer. This conflict is unresolved: it may be an error on the form or two different men, and no birth entry has been inspected.
+
+**Ben Zion Wegh** — Leah’s maternal grandfather. Leah (1956) and Yehuda (1957) both name Henia’s parents as Ben Zion and Ratzi. Hillel Kahana reports that Leah’s children Menachem Ben Zion (1938–1941) and Ratzi (1934–1941) were named after them. No dates or places are known.
+
+**Henia Miller (Wegh; Hedvig)** — Leah’s mother. Yehuda gave her civil name as Hedvig. Her maiden name appears as וועג, ווג and ויג in Hebrew letters, and as Wegh in Latin letters on a grandson’s page. Leah gave Mátészalka as the place of death; Yehuda gave Auschwitz.
+
+**Naming.** Hillel Kahana reports that Ratzi (1934–1941) and Menachem Ben Zion (1938–1941) were named after Henia’s parents, Ratzi and Ben Zion Wegh. Leah’s 1956 page for her mother gives exactly these two names.
+
+**אברהם מילר** — סבה של לאה מצד אביה. גם לאה (1956) וגם יהודה (1957) רשמו שהוריו של יצחק אייזיק הם אברהם ופאווה. שם המשפחה נלקח מהבן; תאריכים ומקומות אינם ידועים.
+
+**יצחק אייזיק מילר** — אביה של לאה, שוחט. המשפחה גרה בספינקא שבמרמורש, ולאחר מכן ב־Nyírgebe שבהונגריה. לאה מסרה שנולד ב־1880 ויהודה ב־1887. מקום הלידה שרשמה לאה קשה לקריאה ואינו תואם לקאלין. לאה רשמה את מטסלקה כמקום המוות; יהודה רשם את אושוויץ. בשני הדפים מצוינים חמישה ילדים; שלושה מוצגים כאן, יהודה שרד ומילא דפים משלו, ושם החמישי אינו מופיע בדפים שנבדקו.
+
+**לאה כהנא (מילר)** — 30 בדצמבר 2026: משפחת המוצא של לאה זוהתה מתוך חמישה דפי עד ביד ושם שמילאה וחתמה ביפו בנובמבר 1956, לאביה, לאמה, לאחותה, לאחיה ולגיסה. היא חתמה בעברית, לאה או לאה כהנא. השמות תואמים את דף ההנצחה בספר בעלה באר חיים, וגם דפים נפרדים שמילאו אחיה יהודה והנכד דב כהנא.
+
+שמה הפרטי ההונגרי או הרומני לא נמצא. לאמה, לאחותה ולאחיה היו גם שמות לועזיים (Hedvig,‏ Jolán ו־Emil), ולכן ייתכן שגם לה היה. הרישומים הבאים לבדיקה הם לידות מסביב לשנים 1905–1909 ב־Nyírgelse וב־Nyírgebe שבהונגריה ובספינקא; אף אחד מהם אינו מקום לידה מוכח.
+
+**יענטא זפיר (מילר; Jolán)** — אחותה של לאה. לאה כתבה את שמה Jenta Zafir; אחיהן יהודה מסר את השם הלועזי Jolán ואת שם המשפחה Safir / Szafir. הדפים של האחים חלוקים לגבי שנת הלידה ומקומה, ולא נבדק רישום לידה. בתה התינוקת נרצחה איתה; בדף מ־1988 שמה ניסל, ילידת יוני 1943.
+
+**עזרא מילר (Emil)** — אחיה של לאה. יהודה מסר את השם הלועזי Emil ותיאר אותו כבחור ישיבה יליד 1920; גם בבאר חיים הוא מכונה בחור. בדף של לאה רשומים 1905 ואישה בשם מרי טירר. הסתירה לא הוכרעה: ייתכן שזו טעות בטופס או שמדובר בשני אנשים, ולא נבדק רישום לידה.
+
+**בן ציון וועג** — סבה של לאה מצד אמה. גם לאה (1956) וגם יהודה (1957) רשמו שהוריה של העניא הם בן ציון וראצי. הלל כהנא מסר שילדיה של לאה, מנחם בנציון (1938–1941) וראצי (1934–1941), נקראו על שמם. תאריכים ומקומות אינם ידועים.
+
+**העניא מילר (וועג; Hedvig)** — אמה של לאה. יהודה מסר ששמה הלועזי היה Hedvig. שם נעוריה כתוב וועג, ווג וויג, ובאותיות לטיניות Wegh בדף של נכד. לאה רשמה את מטסלקה כמקום המוות; יהודה רשם את אושוויץ.
+
+**על שם מי נקראו.** הלל כהנא מסר שראצי (1934–1941) ומנחם בנציון (1938–1941) נקראו על שם הוריה של העניא, ראצי ובן ציון וועג. בדף שמילאה לאה ב־1956 לאמה מופיעים בדיוק שני השמות האלה.
+
+Sources / מקורות:
+
+- [Page of Testimony for Yitzhak Aizik Miller, by his daughter Leah Kahana, Jaffa, 4 November 1956](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28022033_368_2133/224.jpg)
+- [Page of Testimony for Yitzhak Aizik Miller, by his son Yehuda, 1957](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28022033_368_2133/222.jpg)
+- [Be’er Chaim memorial page naming Leah’s parents, sister and brother](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/documentation4/5/full_pdf_srika/9835770/00008.jpg)
+- [Page of Testimony for Henia Miller, by her daughter Leah Kahana, Jaffa, 4 November 1956](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28022024_332_2132/43.jpg)
+- [Page of Testimony for Yenta Zafir, by her sister Leah, Jaffa, November 1956](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/23021836_215_1410/189.jpg)
+- [Page of Testimony for Ezra Miller, by his sister Leah Kahana, Jaffa, November 1956](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/01030808_245_2135/36.jpg)
+- [Page of Testimony for Lipa Zafir, by his sister-in-law Leah Kahana, November 1956](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/23021836_215_1410/193.jpg)
+- [Page of Testimony for Yenta (Jolán) Safir, by her brother Yehuda, 1957](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/01031805_169_2311/66.jpg)
+- [Page of Testimony for the infant Nisel Safir, by her uncle Yehuda, 1988](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/17031305_235_4564/110.jpg)
+- [Page of Testimony for Ezra (Emil) Miller, by his brother Yehuda, 1957](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/01030808_245_2135/34.jpg)
+- [Page of Testimony for Henia (Hedvig) Miller, by her son Yehuda, 1957](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28022024_332_2132/50.jpg)

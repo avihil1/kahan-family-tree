@@ -2743,7 +2743,7 @@ Geni-attached JewishGen birth-index screenshot re-read 19 October 2026: Ziszel, 
 
 **Named children:** Penina Perl Kahana (Miller); Dov Kahana; Shalom Kahana
 
-**Spouse claims:** Leah Kahana (c.1907 – bef.1983; sister of Ezra and Ienta)
+**Spouse claims:** Leah Kahana, née Miller (c.1907 – bef.1983; sister of Ezra and Yenta)
 
 **Evidence, qualifications and remaining work:** Hillel confirmed two additional children, distinct from Penina, Dov and Shalom, who died before 1943. Their names, sex and birth dates remain unknown; they are represented by two unnamed historical child slots, not invented named nodes. At 14:33 on 20 October 2026 he explicitly confirmed the exact death date as 12 May 1956. Its Hebrew calendar conversion is 2 Sivan 5716. The date is now family-confirmed, superseding the earlier conditional reconstruction. The earlier 2 Sivan 5717 statement would map to 1 June 1957 and is superseded; 23 May 1956 and 26 March 1956 profile claims remain source history. This is family testimony plus calendar conversion, not a newly inspected original death record. The inspected 10 April 1903 birth is unchanged.
 
