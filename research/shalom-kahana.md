@@ -1477,3 +1477,14 @@ has still not been located, and his civil name in it is unknown. Earlier “unve
 
 הלל מאשר שאביו שלום כהנא נולד ב־**1 בפברואר 1943**, **כ״ו בשבט תש״ג**. זהו אישור משפחתי והמרת לוח; רישום הלידה
 הרומני טרם אותר, והשם הלועזי הרשום בו אינו ידוע.
+
+
+## Chaim Arye’s Timișoara stamp — 30 December 2026
+
+![Stamp: חיים אריה כהנא, Timișoara, KAHAN CH. LEIB](chaim-arye-timisoara-stamp.png)
+
+30 December 2026: his personal stamp from Timișoara was found, photographed in an auction catalogue on a copy of Arvei Nachal (Josefov, 1879), Brand auction 13, lot 27. It reads “חיים אריה כהנא / טימישארא - Timișoara / KAHAN CH. LEIB”, so he used the Latin spelling Kahan there. The stamp is undated. The catalogue names his father as Rabbi Dov Kahana and says he was appointed dayan in Timișoara in 5693 (1932–1933) and later headed the Nadvorna yeshiva Maamar Mordechai in Tel Aviv–Jaffa. The town and the yeshiva agree with the title page of his book Be’er Chaim; the appointment year rests on the catalogue alone. Its claim of descent from the author of Kuntres HaSfeikot of Sighet is not adopted.
+
+Sources: [catalogue, pages 15–16](https://bidspirit-images.global.ssl.fastly.net/brandauctionDocs/676/catalog/_13_.pdf#page=16); [Be’er Chaim title page](https://assets.yadvashem.org/image/upload/t_f_image/f_auto/q_auto/v1/remote_media/documentation4/5/full_pdf_srika/9835770/00006.jpg).
+
+30 בדצמבר 2026: נמצאה חותמתו האישית מטימישוארה, בצילום בקטלוג מכירה פומבית על עותק של ערבי נחל (יוזעפאף, תר״מ), מכירה 13 של Brand, פריט 27. נוסחה: ״חיים אריה כהנא / טימישארא - Timișoara / KAHAN CH. LEIB״, ומכאן שהשתמש שם בכתיב הלועזי Kahan. החותמת אינה מתוארכת. לפי הקטלוג אביו הוא הרב דב כהנא, הוא נתמנה לדומ״ץ בטימישוארה בשנת תרצ״ג (1932–1933), ולאחר מכן עמד בראש ישיבת נדבורנה ״מאמר מרדכי״ בתל אביב־יפו. העיר והישיבה תואמות את שער ספרו באר חיים; שנת המינוי נשענת על הקטלוג בלבד. הייחוס בקטלוג לבעל קונטרס הספיקות מסיגט לא אומץ.
